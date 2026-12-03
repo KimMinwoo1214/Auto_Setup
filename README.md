@@ -3,6 +3,8 @@
 A collection of modular shell scripts for automatic computer environment setup for KimMinwoo.
 This project automates the installation of essential tools, ROS 2, Miniconda, and a professional Neovim setup (LunarVim).
 
+Windows WSL 2로 옮길 때는 [WSL 이전 안내](wsl/README.md)를 따른다. 현재 Ubuntu 백업, WSL 설치, ROS 빌드 검증 순서가 포함되어 있다.
+
 ## Features
 - Base Utilities: git, wget, curl, build-essential, xclip, etc.
 
